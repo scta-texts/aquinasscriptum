@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-16T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -397,7 +398,7 @@
       "plan of Book I"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d9q1-d1e97"
@@ -417,7 +418,7 @@
       "subsistent relations"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d9q1-d1e181",
@@ -446,7 +447,7 @@
       "Athanasian Creed"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d9q1-d1e225",
@@ -477,7 +478,7 @@
       "Arianism"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d9q1-Dd1e92",

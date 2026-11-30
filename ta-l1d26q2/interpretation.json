@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-16T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -672,7 +673,7 @@
       "notions"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-d1e97"
@@ -692,7 +693,7 @@
       "esse and ratio of relation"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-d1e109",
@@ -723,7 +724,7 @@
       "relations of origin"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-d1e159",
@@ -752,7 +753,7 @@
       "communis spiratio"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-d1e200",
@@ -783,7 +784,7 @@
       "heresies"
     ],
     "_metadata": {
-      "level": "expositio",
+      "level": "exposition",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-d1e248"
@@ -805,7 +806,7 @@
       "personal properties"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q2-Dd1e92",

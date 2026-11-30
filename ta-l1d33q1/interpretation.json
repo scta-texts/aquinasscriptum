@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-11-08T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -945,7 +946,7 @@
       "divine simplicity"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e97"
@@ -965,7 +966,7 @@
       "ratio as intention"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e147",
@@ -994,7 +995,7 @@
       "abstract and concrete"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e200",
@@ -1024,7 +1025,7 @@
       "eternal relations"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e250",
@@ -1051,7 +1052,7 @@
       "actiones sunt suppositorum"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e298",
@@ -1078,7 +1079,7 @@
       "theological opinion"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e339",
@@ -1100,7 +1101,7 @@
       "scope of negation"
     ],
     "_metadata": {
-      "level": "expositio",
+      "level": "exposition",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-d1e364"
@@ -1122,7 +1123,7 @@
       "error vs. heresy"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1-Dd1e92",

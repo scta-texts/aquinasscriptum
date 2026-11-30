@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-08T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -1788,7 +1789,7 @@
       "caritas forma fidei"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e125",
@@ -1807,7 +1808,7 @@
       "virtue"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e147",
@@ -1825,7 +1826,7 @@
       "species of faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e172",
@@ -1847,7 +1848,7 @@
       "common and special form"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e195",
@@ -1868,7 +1869,7 @@
       "mode of virtue"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e213",
@@ -1888,7 +1889,7 @@
       "species moris"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e231",
@@ -1905,7 +1906,7 @@
       "faith of demons"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e357",
@@ -1924,7 +1925,7 @@
       "loss of faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e393",
@@ -1945,7 +1946,7 @@
       "compelled assent"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e415",
@@ -1966,7 +1967,7 @@
       "per modum naturae"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e434",
@@ -1983,7 +1984,7 @@
       "persistence of faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e461",
@@ -2001,7 +2002,7 @@
       "act of unformed faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e486",
@@ -2019,7 +2020,7 @@
       "formation of faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e508",
@@ -2040,7 +2041,7 @@
       "species of faith"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e531",
@@ -2059,7 +2060,7 @@
       "persistence of act"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e549",
@@ -2080,7 +2081,7 @@
       "participation of mode"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e570",
@@ -2098,7 +2099,7 @@
       "fides informis"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e108"
@@ -2120,7 +2121,7 @@
       "perfect act"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-Dd1e120",
@@ -2148,7 +2149,7 @@
       "privation versus positive disorder"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e253",
@@ -2184,7 +2185,7 @@
       "integrity of faith"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-Dd1e352",
@@ -2208,7 +2209,7 @@
       "participation"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-Dd1e456",
@@ -2231,7 +2232,7 @@
       "experiential knowledge of faith"
     ],
     "_metadata": {
-      "level": "expositio",
+      "level": "exposition",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-d1e589"
@@ -2256,7 +2257,7 @@
       "numerical identity"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q3-Dd1e103",

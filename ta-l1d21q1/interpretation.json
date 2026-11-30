@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-16T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -438,7 +439,7 @@
       "solus Deus est Deus"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e148",
@@ -455,7 +456,7 @@
       "solus Deus est pater"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e169",
@@ -473,7 +474,7 @@
       "exponibles"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e181",
@@ -493,7 +494,7 @@
       "analogy of paternity"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e204"
@@ -508,7 +509,7 @@
       "Trinitarian logic"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e97"
@@ -526,7 +527,7 @@
       "exponibles"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-Dd1e143",
@@ -548,7 +549,7 @@
       "exclusion of correlatives"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-d1e220",
@@ -581,7 +582,7 @@
       "Trinitarian logic"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1-Dd1e92",

@@ -1,6 +1,7 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-09-30T00:00:00Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
@@ -1223,7 +1224,7 @@
       "nobility of science"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e935",
@@ -1245,7 +1246,7 @@
       "infused vs. acquired habit"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e978",
@@ -1266,7 +1267,7 @@
       "certitude of faith"
     ],
     "_metadata": {
-      "level": "quaestiuncula",
+      "level": "subquestion",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e999",
@@ -1289,7 +1290,7 @@
       "contemplation of first truth"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e1023",
@@ -1314,7 +1315,7 @@
       "theology as scientia"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e1052",
@@ -1340,7 +1341,7 @@
       "fides quaerens intellectum"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e1074",
@@ -1367,7 +1368,7 @@
       "natural vs. infused perfection"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e838",
@@ -1401,7 +1402,7 @@
       "infused virtue"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e893",
@@ -1435,7 +1436,7 @@
       "fides quaerens intellectum"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-Dd1e930",
@@ -1466,7 +1467,7 @@
       "subject of predication"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e1106",
@@ -1499,7 +1500,7 @@
       "faith and argument"
     ],
     "_metadata": {
-      "level": "articulus",
+      "level": "article",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e1148",
@@ -1533,7 +1534,7 @@
       "sacra doctrina"
     ],
     "_metadata": {
-      "level": "div",
+      "level": "unlabeled",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-d1e96"
@@ -1565,7 +1566,7 @@
       "philosophy as handmaid"
     ],
     "_metadata": {
-      "level": "quaestio",
+      "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1-Dd1e92",

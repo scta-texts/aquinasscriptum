@@ -1,9 +1,10 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-11-08T00:00:00Z",
     "model": "claude-opus-5-5",
-    "prompt_version": "interpretation-v1",
+    "prompt_version": "interpretation-ancestors-v1",
     "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
     "generation_method": "hierarchical",
     "scope": "Ancestor levels above the item for all of Book I (Prologue and Distinctions 1–48), Book II Distinction 44, and Book III Distinctions 23–25, together with a complete Book I entry and partial Book II, Book III, and whole-work entries built from them.",
@@ -29,14 +30,14 @@
       "philosophy as handmaid"
     ],
     "_metadata": {
-      "level": "prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prolq1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
       "source_commit": "4fb0aa0b8b8d050f814dea91432e72041c8d5e34",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -64,7 +65,7 @@
       "perfect and imperfect enjoyment"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d1q1",
@@ -74,7 +75,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -101,14 +102,14 @@
       "faith and reason"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d2q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -137,7 +138,7 @@
       "capax Dei"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d3q1",
@@ -148,7 +149,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -173,7 +174,7 @@
       "Trinitarian logic"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d4q1",
@@ -181,7 +182,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -207,7 +208,7 @@
       "circumincession"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d5q1",
@@ -216,7 +217,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -239,14 +240,14 @@
       "Eunomius"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d6q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -271,7 +272,7 @@
       "impotence"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d7q1",
@@ -279,7 +280,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -311,7 +312,7 @@
       "individuation"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d8q1",
@@ -322,7 +323,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -347,7 +348,7 @@
       "real vs. conceptual relations"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d9q1",
@@ -355,7 +356,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -380,14 +381,14 @@
       "appropriation"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d10q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "bb0058e2df7c1b220a4f0c056336f14dfa8c9a8c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -409,14 +410,14 @@
       "Greek–Latin controversy"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d11q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -438,14 +439,14 @@
       "ordered causes"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d12q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -467,14 +468,14 @@
       "ingenitus"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d13q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -498,7 +499,7 @@
       "sacramental ministry"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d14q1",
@@ -507,7 +508,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -531,7 +532,7 @@
       "certainty of grace"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d15q1",
@@ -542,7 +543,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -564,14 +565,14 @@
       "planting of the Church"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d16q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -596,7 +597,7 @@
       "reflexivity"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d17q1",
@@ -604,7 +605,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -626,14 +627,14 @@
       "divine names and possessives"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d18q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -661,7 +662,7 @@
       "immortality of the soul"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d19q1",
@@ -672,7 +673,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -693,14 +694,14 @@
       "appropriation"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d20q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "ee898a4d3638809ed66e5dd6e4a579f2b875da0d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -721,7 +722,7 @@
       "Trinitarian logic"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d21q1",
@@ -729,7 +730,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -750,14 +751,14 @@
       "division of names"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d22q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -779,14 +780,14 @@
       "Latin–Greek terminology"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d23q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -808,7 +809,7 @@
       "Trinitas"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d24q1",
@@ -816,7 +817,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -838,14 +839,14 @@
       "incommunicability"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d25q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -868,7 +869,7 @@
       "personal properties"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d26q1",
@@ -876,7 +877,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -898,7 +899,7 @@
       "exemplarity"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d27q1",
@@ -906,7 +907,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -928,7 +929,7 @@
       "Son as Image"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d28q1",
@@ -936,7 +937,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -957,14 +958,14 @@
       "unum principium"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d29q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -985,14 +986,14 @@
       "Incarnation"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d30q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-16T00:00:00Z",
       "source_commit": "c11598230456a5a40b60300c8d9c6d4aec0e0c5d",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1014,7 +1015,7 @@
       "pulchritudo"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d31q1",
@@ -1023,7 +1024,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1043,7 +1044,7 @@
       "Spirit and creation"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d32q1",
@@ -1051,7 +1052,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1072,14 +1073,14 @@
       "error vs. heresy"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d33q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1100,7 +1101,7 @@
       "similitudo proportionalitatis"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d34q1",
@@ -1109,7 +1110,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1130,14 +1131,14 @@
       "pure act"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d35q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1157,7 +1158,7 @@
       "essentia imitabilis"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d36q1",
@@ -1165,7 +1166,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1193,7 +1194,7 @@
       "divine infinity vs. angelic finitude"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d37q1",
@@ -1203,7 +1204,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
       "source_commit": "4fb0aa0b8b8d050f814dea91432e72041c8d5e34",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1223,14 +1224,14 @@
       "necessitas conditionata"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d38q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1251,7 +1252,7 @@
       "problem of evil"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d39q1",
@@ -1259,7 +1260,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1281,7 +1282,7 @@
       "permission"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d40q1",
@@ -1291,7 +1292,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1312,14 +1313,14 @@
       "enuntiabilia and tense"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d41q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1340,7 +1341,7 @@
       "potentia obedientialis"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d42q1",
@@ -1348,7 +1349,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1367,7 +1368,7 @@
       "justice and mercy"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d43q1",
@@ -1375,7 +1376,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1396,14 +1397,14 @@
       "immutability of power"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d44q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1422,14 +1423,14 @@
       "voluntas beneplaciti vs. signi"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d45q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1448,14 +1449,14 @@
       "perfection of the universe"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d46q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1475,14 +1476,14 @@
       "natural law"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d47q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1502,14 +1503,14 @@
       "order of theology"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1d48q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1535,7 +1536,7 @@
       "servitude and sin"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l2d44q1",
@@ -1543,7 +1544,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
       "source_commit": "4fb0aa0b8b8d050f814dea91432e72041c8d5e34",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1574,7 +1575,7 @@
       "heresy"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23q1",
@@ -1583,7 +1584,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-08T00:00:00Z",
       "source_commit": "fb86136b8e55a7612aaff9f972eb2d532f5c461c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1610,14 +1611,14 @@
       "merit of faith"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d24q1"
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-08T00:00:00Z",
       "source_commit": "fb86136b8e55a7612aaff9f972eb2d532f5c461c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1644,7 +1645,7 @@
       "Trinity"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d25q1",
@@ -1652,7 +1653,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-08T00:00:00Z",
       "source_commit": "fb86136b8e55a7612aaff9f972eb2d532f5c461c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1696,7 +1697,7 @@
       "divine omnipresence"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l1prol",
@@ -1751,7 +1752,7 @@
       ],
       "partial": false,
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1771,7 +1772,7 @@
       "authority and sin"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l2d44"
@@ -1779,7 +1780,7 @@
       "partial": true,
       "coverage": "1 of 44 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-03T00:00:00Z",
       "source_commit": "4fb0aa0b8b8d050f814dea91432e72041c8d5e34",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1806,7 +1807,7 @@
       "development of doctrine"
     ],
     "_metadata": {
-      "level": "liber",
+      "level": "book",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "ta-l3d23",
@@ -1816,7 +1817,7 @@
       "partial": true,
       "coverage": "3 of 40 direct children have interpretations",
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-08T00:00:00Z",
       "source_commit": "fb86136b8e55a7612aaff9f972eb2d532f5c461c",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
@@ -1871,7 +1872,7 @@
       "partial": true,
       "coverage": "3 of 4 direct children have interpretations; two of the three (ta-l2, ta-l3) are themselves partial",
       "model": "claude-opus-5-5",
-      "prompt_version": "interpretation-v1",
+      "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-11-08T00:00:00Z",
       "source_commit": "2e5a74a5983ece14c2e9e584cd93ec37f5e4d446",
       "source_structure": "scta-projectfiles/ta-projectdata.xml"
